@@ -15,3 +15,6 @@ You got a [build-in terminal](https://support.apple.com/guide/terminal/welcome/m
 * `ssh val@172.16.43.55 `
 * `exit`
 
+3. Install [FileZilla](https://filezilla-project.org/download.php?type=client) clients based on you system!
+
+4. Open FileZilla and establish a link to our server(172.16.43.55) via a SSH protocol.
