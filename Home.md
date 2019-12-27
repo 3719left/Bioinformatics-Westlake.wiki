@@ -30,3 +30,4 @@ Let's roll out!
 1. [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
 2. [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
 3. [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
+4. In class practice for absolute and relative filesystem.
