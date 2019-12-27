@@ -25,9 +25,17 @@ You got a [build-in terminal](https://support.apple.com/guide/terminal/welcome/m
 
 Let's roll out!
 
-## Part I
+## Part I Shell Basic
 [Introducing the Shell from Software Carpentry](http://swcarpentry.github.io/shell-novice/)
 1. [Introducing the Shell](http://swcarpentry.github.io/shell-novice/01-intro/)
 2. [Navigating Files and Directories](http://swcarpentry.github.io/shell-novice/02-filedir/)
 3. [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
 4. In class practice for absolute and relative filesystem.
+
+## Part II BLAST and HMMER
+
+## Part III MAFFT
+
+## Part IV FastTree
+
+## Part V iTOL
