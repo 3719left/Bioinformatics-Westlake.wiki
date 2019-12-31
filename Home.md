@@ -39,7 +39,9 @@ Let's roll out!
 4. In class practice for absolute and relative filesystem.
 
 ## Part II BLAST and HMMER
-Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
+* Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
+* Set up a database
+`makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
 
 ## Part III MAFFT
 
