@@ -43,9 +43,12 @@ Let's roll out!
 * Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
 * Run you BLAST locally
-`blastp -query yourquery.txt -db your database -evalue 1e-10 -out youroutput -outfmt 6 -num_alignments 1000 -num_threads 6`
+`blastp -query yourquery.txt -db your database -evalue 1e-10 -out yourblastoutput -outfmt 6 -num_alignments 1000 -num_threads 6`
 * Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
 * Extract match region.
+`awk '{print  "\t"  "\t" 0}' yourblastoutput > startandend.bed`
+* You need [bedrolls](https://bedtools.readthedocs.io/en/latest/).
+`bedtools getfasta -fi your database -bed startandend.bed -fo matchregion.fa`
 
 ## Part III MAFFT
 
