@@ -45,7 +45,7 @@ Let's roll out!
 * Run you BLAST locally
 `blastp -query yourquery.txt -db your database -evalue 1e-10 -out youroutput -outfmt 6 -num_alignments 1000 -num_threads 6`
 * Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
-*Extract match region.
+* Extract match region.
 
 ## Part III MAFFT
 
