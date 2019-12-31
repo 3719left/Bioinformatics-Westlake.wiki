@@ -2,21 +2,27 @@
 
 ## Preparation
 
+
 1. You need a Shell!
 
 For Windows Users
+
 Use PowerShell (It is pre-installed in Windows 7 and newer systems).
 * To [check](https://www.tenforums.com/tutorials/25581-open-windows-powershell-windows-10-a.html?__cf_chl_jschl_tk__=a39a33933a761935dfe33b1fae5e3bfea2dba277-1577418719-0-AYsC-yugSOkKsR2CC6aG9pk9_1lN1ULdvcD05iyv5MsVfoT2X_7j-m5sA0UNyC1tLBAUfYMum4r8aARt9nRiVX3Eqpxiy5kx4Zu9_79m0brj1rAieylwtbBPsOVdfS3XE3lXrmRReREyh4zQMhwDOjy4SDCzFNugLW0epS72rs54KXqsbMdJaXMS4PnsITii1dpVXK_-YCWT9Oq0cbfET6lfmnfFnNlIqal3Y5XDpE8Lg3L-Q43oCwxjHFisBxSndgYPqs2BsX8KchIJOUR0VYwriJe1NHoeILApq7MEHOxwaPIDn5yPm2TDY3DYLUyfgMwxCYUWvQX2dRCvjZUrK7g) if you have Powershell.
 * To [install](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-6) PowerShell in case you don't have one.
 
 For Mac Users
+
 You got a [build-in terminal](https://support.apple.com/guide/terminal/welcome/mac).
+
 
 2. To test if it worked, open a terminal and try
 * `ssh yourname@172.16.43.55 `
 * `exit`
 
+
 3. Install [FileZilla](https://filezilla-project.org/download.php?type=client) clients based on you system!
+
 
 4. Open FileZilla and establish a link to our server(172.16.43.55) via a SSH protocol.
 
@@ -33,6 +39,7 @@ Let's roll out!
 4. In class practice for absolute and relative filesystem.
 
 ## Part II BLAST and HMMER
+Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
 
 ## Part III MAFFT
 
