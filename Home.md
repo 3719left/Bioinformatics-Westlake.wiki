@@ -39,6 +39,8 @@ Let's roll out!
 4. In class practice for absolute and relative filesystem.
 
 ## Part II BLAST and HMMER
+
+### BLAST
 * Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
 * Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
@@ -49,6 +51,8 @@ Let's roll out!
 `awk '{print  "\t"  "\t" 0}' yourblastoutput > startandend.bed`
 * You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
 `bedtools getfasta -fi your database -bed startandend.bed -fo matchregion.fa`
+
+### HMMER
 
 ## Part III MAFFT
 
