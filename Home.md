@@ -42,7 +42,9 @@ Let's roll out!
 * Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
 * Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
-
+* Run you BLAST locally
+`blastp -query yourquery.txt -db your database -evalue 1e-10 -out youroutput -outfmt 6 -num_alignments 1000 -num_threads 6`
+* Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
 ## Part III MAFFT
 
 ## Part IV FastTree
