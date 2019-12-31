@@ -47,7 +47,7 @@ Let's roll out!
 * Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
 * Extract match region.
 `awk '{print  "\t"  "\t" 0}' yourblastoutput > startandend.bed`
-* You need [bedrolls](https://bedtools.readthedocs.io/en/latest/).
+* You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
 `bedtools getfasta -fi your database -bed startandend.bed -fo matchregion.fa`
 
 ## Part III MAFFT
