@@ -45,16 +45,23 @@ Let's roll out!
 ### BLAST
 * Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
-* Run you BLAST locally
+* Run your BLAST locally
 `blastp -query yourquery.txt -db yourdatabase -evalue 1e-10 -out yourblastoutput -outfmt 6 -num_alignments 1000 -num_threads 6`
 * Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
-* Extract match region.
+* Extract match region
 `awk '{print $2 "\t" $9 "\t" $10}' yourblastoutput > startandend.bed`
 * You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
 `bedtools getfasta -fi yourdatabase -bed startandend.bed -fo matchregion.fa`
 
 ### HMMER
 * Get your query profile from [Pfam](http://pfam.xfam.org) first.
+* Create your dataset
+`esl-sfetch --index yourdataset.fasta`
+* Run your HMMSEARCH
+`hmmsearch --domE 1e-5 --domtblout yourhits.dtbl yourqueryprofile.hmm yourdataset.fasta`
+* Extract match region
+grep -v "^#" yourhits.dtbl | awk '{print $1"/"$20"-"$21, $20, $21, $1}' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa
+
 ## Part III MAFFT
 
 ## Part IV FastTree
