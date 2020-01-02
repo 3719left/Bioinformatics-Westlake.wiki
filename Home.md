@@ -60,3 +60,6 @@ Let's roll out!
 ## Part IV FastTree
 
 ## Part V iTOL
+
+## Appendix I antiSMASH
+* Run a [antiSMASH](https://antismash.secondarymetabolites.org/#!/start) online first.
