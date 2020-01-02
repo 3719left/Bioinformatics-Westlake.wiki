@@ -39,6 +39,7 @@ Let's roll out!
 3. [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
 4. In class practice for absolute and relative filesystem.
 
+A [cheatsheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/) that might help you remember basic commands.
 ***
 
 ## Part II BLAST and HMMER
@@ -69,17 +70,24 @@ Let's roll out!
 ## Part III MAFFT
 * Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
 
-Run MAFFT in interactive mode on local server.
+1. Run MAFFT in interactive mode on local server.
+`mafft`
 
-Read [manual and tips](https://mafft.cbrc.jp/alignment/software/) if you are in trouble. 
+2. Read [manual and tips](https://mafft.cbrc.jp/alignment/software/) if you are in trouble. 
 
 ***
 
 ## Part IV FastTree
+* All about [FastTree](http://www.microbesonline.org/fasttree/).
+* Run Fasttree
+`fasttree youralignment.fa > yourtree.newick`
 
 ***
 
 ## Part V iTOL
+1. Register an [iTOL](https://itol.embl.de) account first.
+2. Upload your newick tree and edit it.
+3. Save your tree and share it with your colleagues.
 
 ***
 
