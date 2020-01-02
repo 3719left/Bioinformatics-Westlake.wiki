@@ -39,6 +39,8 @@ Let's roll out!
 3. [Working With Files and Directories](http://swcarpentry.github.io/shell-novice/03-create/)
 4. In class practice for absolute and relative filesystem.
 
+***
+
 ## Part II BLAST and HMMER
 
 * Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
@@ -62,12 +64,20 @@ Let's roll out!
 * Extract match region
 grep -v "^#" yourhits.dtbl | awk '{print $1"/"$20"-"$21, $20, $21, $1}' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa
 
+***
+
 ## Part III MAFFT
 Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
 
+***
+
 ## Part IV FastTree
 
+***
+
 ## Part V iTOL
+
+***
 
 ## Appendix I antiSMASH
 * Run a [antiSMASH](https://antismash.secondarymetabolites.org/#!/start) online first.
