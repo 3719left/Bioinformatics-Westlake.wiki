@@ -63,6 +63,7 @@ Let's roll out!
 grep -v "^#" yourhits.dtbl | awk '{print $1"/"$20"-"$21, $20, $21, $1}' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa
 
 ## Part III MAFFT
+Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
 
 ## Part IV FastTree
 
