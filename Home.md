@@ -54,7 +54,7 @@ Let's roll out!
 `bedtools getfasta -fi yourdatabase -bed startandend.bed -fo matchregion.fa`
 
 ### HMMER
-
+* Get your query profile from [Pfam](http://pfam.xfam.org) first.
 ## Part III MAFFT
 
 ## Part IV FastTree
