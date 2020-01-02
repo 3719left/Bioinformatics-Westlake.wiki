@@ -62,12 +62,16 @@ Let's roll out!
 3. Run your HMMSEARCH
 `hmmsearch --domE 1e-5 --domtblout yourhits.dtbl yourqueryprofile.hmm yourdataset.fasta`
 4. Extract match region
-grep -v "^#" yourhits.dtbl | awk '{print $1"/"$20"-"$21, $20, $21, $1}' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa
+`grep -v "^#" yourhits.dtbl | awk '{print "/"0"-"1, 0, 1, }' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa`
 
 ***
 
 ## Part III MAFFT
 * Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
+
+Run MAFFT in interactive mode on local server.
+
+Read [manual and tips](https://mafft.cbrc.jp/alignment/software/) if you are in trouble. 
 
 ***
 
