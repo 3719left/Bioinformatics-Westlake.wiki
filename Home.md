@@ -45,29 +45,29 @@ Let's roll out!
 
 * Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
 ### BLAST
-* Set up a database
+1. Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
-* Run your BLAST locally
+2. Run your BLAST locally
 `blastp -query yourquery.txt -db yourdatabase -evalue 1e-10 -out yourblastoutput -outfmt 6 -num_alignments 1000 -num_threads 6`
-* Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
-* Extract match region
+3. Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
+4. Extract match region
 `awk '{print $2 "\t" $9 "\t" $10}' yourblastoutput > startandend.bed`
-* You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
+5. You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
 `bedtools getfasta -fi yourdatabase -bed startandend.bed -fo matchregion.fa`
 
 ### HMMER
-* Get your query profile from [Pfam](http://pfam.xfam.org) first.
-* Create your dataset
+1. Get your query profile from [Pfam](http://pfam.xfam.org) first.
+2. Create your dataset
 `esl-sfetch --index yourdataset.fasta`
-* Run your HMMSEARCH
+3. Run your HMMSEARCH
 `hmmsearch --domE 1e-5 --domtblout yourhits.dtbl yourqueryprofile.hmm yourdataset.fasta`
-* Extract match region
+4. Extract match region
 grep -v "^#" yourhits.dtbl | awk '{print $1"/"$20"-"$21, $20, $21, $1}' | esl-sfetch -Cf yourdataset.fasta - > matchregion.fa
 
 ***
 
 ## Part III MAFFT
-Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
+* Run a [MAFFT](https://mafft.cbrc.jp/alignment/server/) online first.
 
 ***
 
