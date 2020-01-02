@@ -40,17 +40,17 @@ Let's roll out!
 
 ## Part II BLAST and HMMER
 
-### BLAST
 * Run a [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) and a [HMMER](https://www.ebi.ac.uk/Tools/hmmer/) search on line first.
+### BLAST
 * Set up a database
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
 * Run you BLAST locally
-`blastp -query yourquery.txt -db your database -evalue 1e-10 -out yourblastoutput -outfmt 6 -num_alignments 1000 -num_threads 6`
+`blastp -query yourquery.txt -db yourdatabase -evalue 1e-10 -out yourblastoutput -outfmt 6 -num_alignments 1000 -num_threads 6`
 * Information in [Format 6](https://bioinformaticsonline.com/pages/view/37198/understanding-blastn-output-format-6).
 * Extract match region.
-`awk '{print  "\t"  "\t" 0}' yourblastoutput > startandend.bed`
+`awk '{print $2 "\t" $9 "\t" $10}' yourblastoutput > startandend.bed`
 * You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
-`bedtools getfasta -fi your database -bed startandend.bed -fo matchregion.fa`
+`bedtools getfasta -fi yourdatabase -bed startandend.bed -fo matchregion.fa`
 
 ### HMMER
 
