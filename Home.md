@@ -93,3 +93,7 @@ A [cheatsheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/) t
 
 ## Appendix I antiSMASH
 * Run a [antiSMASH](https://antismash.secondarymetabolites.org/#!/start) online first.
+* Go to your default directory and enter ‘as5env‘ virtual environment by typing `source as5env/bin/activate`
+* Run antiSMASH following [guide](https://docs.antismash.secondarymetabolites.org/command_line/).`antismash yourdata.gbk`
+* Quit ‘as5env‘ virtual environment by typing `deactivate`
+
