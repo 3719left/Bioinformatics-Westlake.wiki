@@ -1,7 +1,5 @@
 # Welcome to the Bioinformatics-Westlake wiki!
-
-:checkered_flag:
-
+***
 ## Preparation
 
 1. You need a Shell!
