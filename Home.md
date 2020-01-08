@@ -1,5 +1,6 @@
 # Welcome to the Bioinformatics-Westlake wiki!
-![Westlake logo](https://www.westlake.edu.cn/images/logo.png)
+
+![MacDown logo](https://www.westlake.edu.cn/images/logo.png)
 
 ## Preparation
 
