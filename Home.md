@@ -1,6 +1,6 @@
 # Welcome to the Bioinformatics-Westlake wiki!
 
-![Westlake logo](https://pic4.zhimg.com/50/v2-74e23ced5fe4640ec54033a1c1368c3a_hd.jpg)
+![Westlake logo](https://github.com/3719left/Bioinformatics-Westlake/blob/master/v2-74e23ced5fe4640ec54033a1c1368c3a_hd.jpg)
 
 ## Preparation
 
