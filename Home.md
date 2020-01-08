@@ -100,6 +100,5 @@ A [cheatsheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/) t
 2. Run antiSMASH following [guide](https://docs.antismash.secondarymetabolites.org/command_line/).`antismash yourdata.gbk`
 3. Quit ‘as5env‘ virtual environment by typing `deactivate`
 
-## Appendix II BiG-SCAPE
-
-## Appendix III CORASON
+## Appendix II BiG-SCAPE and CORASON
+Read the tutorial on [site](https://bigscape-corason.secondarymetabolites.org/tutorial/index.html).
