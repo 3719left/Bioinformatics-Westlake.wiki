@@ -19,6 +19,7 @@ You got a [build-in terminal](https://support.apple.com/guide/terminal/welcome/m
 
 2. To test if it worked, open a terminal and try
 * `ssh yourname@172.16.43.55 `
+* Type in your password
 * `exit`
 
 
