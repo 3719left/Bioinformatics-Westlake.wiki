@@ -80,6 +80,9 @@ A [cheatsheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/) t
 
 ## Part IV FastTree
 * All about [FastTree](http://www.microbesonline.org/fasttree/).
+
+`sed -i furthurtrimp103.fastq -e 's/ /_/g'`
+
 * Run Fasttree
 `fasttree youralignment.fa > yourtree.newick`
 
