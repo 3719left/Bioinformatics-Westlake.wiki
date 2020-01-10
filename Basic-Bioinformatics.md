@@ -26,7 +26,7 @@ You got a [build-in terminal](https://support.apple.com/guide/terminal/welcome/m
 3. Install [FileZilla](https://filezilla-project.org/download.php?type=client) clients based on you system!
 
 
-4. Open FileZilla and establish a link to our server(172.16.43.55) via a SSH protocol.
+4. Open FileZilla and establish a link to our server(172.16.43.55) via a SFTP protocol.
 
 
 ***
@@ -49,15 +49,15 @@ A [cheatsheet](http://cheatsheetworld.com/programming/unix-linux-cheat-sheet/) t
 ### BLAST
 1. Set up a database
 
-Blast will read words before first SPACE as IDs and the IDs should not be too long!
+Blast will read words before first `SPACE` as IDs and the IDs should not be too long!
 
-So you may consider use 
+* So you may consider use `sed -i youralignment.fa -e 's/A/B/g'` for some substitution(A to B).
 
-`sed -i youralignment.fa -e 's/A/B/g'` 
+* And get rid of unnecessary information after `SPACE` 
 
-for some substitution(A to B).
+`sed -e 's/^\(>[^[:space:]]*\).*/\1/' longID.fasta > shortID.fasta`
 
-Then we can run
+* Then we can run
 
 `makeblastdb -in yourproteins.fasta -dbtype prot -parse_seqids -hash_index -out yourdatabase`
 
@@ -133,9 +133,13 @@ Then we can run
 
 ### Run antismash on our server
 
-1. Go to your default directory and enter ‘as5env‘ virtual environment by typing `source as5env/bin/activate`
+1. Go to your default directory and enter ‘as5env‘ virtual environment by typing 
 
-2. Run antiSMASH following [guide](https://docs.antismash.secondarymetabolites.org/command_line/).`antismash yourdata.gbk`
+`source as5env/bin/activate`
+
+2. Run antiSMASH following [guide](https://docs.antismash.secondarymetabolites.org/command_line/).
+
+`antismash yourdata.gbk`
 
 3. Quit ‘as5env‘ virtual environment by typing `deactivate`
 
