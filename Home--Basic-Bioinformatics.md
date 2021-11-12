@@ -75,7 +75,7 @@ Blast will read words before first `SPACE` as IDs and the IDs should not be too 
 
 4. Extract match region
 
-`awk '{print $2 "\t" $9 "\t" $10}' yourblastoutput > startandend.bed`
+`awk '{print $2 "\t" $9 "\t" $10}' yourblastoutput.fa > startandend.bed`
 
 5. You need [bedtools](https://bedtools.readthedocs.io/en/latest/).
 
