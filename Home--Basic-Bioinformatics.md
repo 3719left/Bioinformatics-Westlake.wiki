@@ -153,6 +153,6 @@ Blast will read words before first `SPACE` as IDs and the IDs should not be too 
 
 Read the tutorial on [site](https://bigscape-corason.secondarymetabolites.org/tutorial/index.html).
 
-References
+## References
 
 EPP 622 [Bioinformatics Applications Course](https://github.com/mestato/epp622/wiki) by Dr. Meg Staton at UTK
