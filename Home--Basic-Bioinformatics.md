@@ -149,9 +149,13 @@ Blast will read words before first `SPACE` as IDs and the IDs should not be too 
 
 3. Quit ‘as5env‘ virtual environment by typing `deactivate`
 
+***
+
 ## Appendix II BiG-SCAPE and CORASON
 
 Read the tutorial on [site](https://bigscape-corason.secondarymetabolites.org/tutorial/index.html).
+
+***
 
 ## References
 
